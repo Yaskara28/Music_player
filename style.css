@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:wght@600&display=swap');
+
+/*sempre remover as margens antes de começar */
+* {
+    margin: 0;      /*margem 0 em todos os elementos */             
+    padding: 0;     /*padding 0 em todos os elementos */
+}
+
+/*(box sizing mozilla) define que o filho nao sai de dentro do pai */
+body {
+    box-sizing: border-box;                 /*(box sizing mozilla) define que o filho nao sai de dentro do pai */
+    height: 100vh;                          /*100% da altura da tela */
+    background-image: url("fundo.jpg");     /*imagem de fundo */
+    background-size: cover;                 /* cobre toda a tela */
+    background-position: center;            /* centraliza a imagem */
+    background-repeat: no-repeat;           /* não repete */
+    color: #F6F6F6;                       /*cor do texto */
+}
+
+.conteudo {
+    margin: 10% 20%;                 /*margem de 10% em cima e embaixo e 20% nas laterais */
+    display: flex;                   /*display flex para alinhar */
+    align-items: center;             /*centraliza os contairner horizontalmente na pagina */                      
+    flex-direction: column;          /*distribui os itens uniformemente em coluna */
+    gap: 50px;                       /*espaçamento entre os itens */
+}
+
+
+.titulo {
+font-size: 90px;                       /*tamanho da fonte */
+font-family: "Krona One", sans-serif;  /*fonte */    
+}
+
+.botoes button {
+    border-radius: 16px;                   /*borda arredondada */                          
+    font-size: 24px;                       /*tamanho da fonte */                                               
+    font-weight: 600;                      /*negrito */       
+    width: 300px;                          /* largura */
+    height: 50px;                          /* altura */ 
+    background: rgb(92, 1, 145);
+}
+
+.botoes {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+.musica {
+    display: flex;              /* ativa flexbox */
+    align-items: center;        /* alinha verticalmente */
+    justify-content: space-between; /* separa texto e ícone */
+    gap: 8px;                   /* espaço entre texto e imagem */
+    padding: 10px 15px;
+    background-color: #222;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;       /* cursor de mãozinha */
+    font-size: 16px;
+    width: 180px;               /* define largura uniforme */
+}
+
+.musica .icone {
+    width: 20px;   /* tamanho do ícone */
+    height: 20px;
+}
+
